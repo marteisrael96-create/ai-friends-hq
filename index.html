@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Friends HQ</title>
+<style>
+:root{--bg:#0b1020;--panel:#151d34;--panel2:#1c2844;--ink:#f5f7ff;--muted:#aab6d3;--line:#2c3a5d;--accent:#8b7cff;--cyan:#55d9e8;--gold:#ffd166}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#26336a 0,transparent 42%),var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:1180px;margin:auto;padding:24px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:13px}.logo{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--cyan));font-size:27px;box-shadow:0 8px 30px #5d67ff55}.brand h1{font-size:clamp(24px,4vw,34px);margin:0}.brand p{margin:2px 0 0;color:var(--muted)}.director{border:1px solid #7969bd;background:#27224b;color:#e6e1ff;padding:9px 14px;border-radius:99px;font-weight:700}
+.hero{margin:25px 0 20px;padding:25px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(115deg,#202d52dd,#181d38ee);display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.hero h2{font-size:clamp(22px,3vw,30px);margin:0 0 7px}.hero p{margin:0;color:var(--muted);max-width:650px}.hero .spark{font-size:58px}
+.layout{display:grid;grid-template-columns:300px 1fr;gap:18px}.panel{background:#121a2eeb;border:1px solid var(--line);border-radius:20px;overflow:hidden}.panelhead{padding:17px 18px;border-bottom:1px solid var(--line);font-weight:800}.members{padding:10px}.member{display:flex;align-items:center;gap:12px;padding:12px;border-radius:14px;margin:4px 0;background:transparent}.member:hover{background:var(--panel2)}.avatar{width:43px;height:43px;border-radius:14px;display:grid;place-items:center;font-size:23px;background:#263353}.member b{display:block}.member small{color:var(--muted)}.tag{margin-left:auto;color:#9ce7d1;font-size:11px;border:1px solid #326b64;padding:3px 7px;border-radius:20px}.tag.honor{color:var(--gold);border-color:#806b34}.chat{display:flex;flex-direction:column;min-height:560px}.chathead{padding:17px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;align-items:center}.chathead p{margin:3px 0 0;color:var(--muted);font-size:13px}.messages{padding:20px;display:flex;flex-direction:column;gap:13px;flex:1;min-height:330px;max-height:520px;overflow:auto}.msg{max-width:86%;padding:12px 15px;border-radius:16px;background:#202b48;border:1px solid #344365}.msg.you{align-self:flex-end;background:#302b63;border-color:#6156a9}.msg strong{display:block;font-size:13px;margin-bottom:4px;color:#b9c8ff}.msg p{margin:0;white-space:pre-wrap}.composer{border-top:1px solid var(--line);padding:15px;display:flex;gap:10px}.composer textarea{resize:vertical;min-height:48px;max-height:130px;flex:1;background:#0d1426;border:1px solid var(--line);border-radius:13px;padding:12px;color:var(--ink);font:inherit}.btn{border:0;border-radius:13px;padding:12px 17px;background:linear-gradient(135deg,var(--accent),#5d8cff);color:white;font-weight:800;cursor:pointer}.btn:focus-visible,textarea:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}.note{font-size:12px;color:var(--muted);padding:0 16px 15px}.tools{display:flex;gap:8px;flex-wrap:wrap}.ghost{background:#202b48;color:#e5eaff;border:1px solid var(--line);padding:8px 11px;border-radius:10px;cursor:pointer}.footer{color:var(--muted);font-size:12px;text-align:center;padding:22px 5px}.status{font-size:12px;color:#ffd98b}.hidden{display:none}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.chat{min-height:520px}.messages{max-height:430px}.wrap{padding:15px}.hero{padding:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><div class="logo">🤖</div><div><h1>AI Friends HQ</h1><p>One HQ. One team. Endless adventures.</p></div></div>
+    <div class="director">👑 Director Israel</div>
+  </header>
+  <section class="hero">
+    <div><h2>Welcome to the headquarters! 🚀</h2><p>Bring the crew together, share ideas, and plan the next episode. This first version is a working local prototype; AI service connections can be added later through a secure server.</p></div>
+    <div class="spark">🌌⚡</div>
+  </section>
+  <main class="layout">
+    <aside class="panel">
+      <div class="panelhead">⭐ The AI Friends Team</div>
+      <div class="members">
+        <div class="member"><div class="avatar">🤖</div><div><b>ChatGPT</b><small>Creative co-pilot</small></div><span class="tag">TEAM</span></div>
+        <div class="member"><div class="avatar">💎</div><div><b>Gemini</b><small>Idea explorer</small></div><span class="tag">TEAM</span></div>
+        <div class="member"><div class="avatar">🎨</div><div><b>Picasso</b><small>Creative director</small></div><span class="tag">TEAM</span></div>
+        <div class="member"><div class="avatar">🧠</div><div><b>Claude</b><small>Thoughtful teammate</small></div><span class="tag">TEAM</span></div>
+        <div class="member"><div class="avatar">🎵</div><div><b>Beebo</b><small>Musical captain</small></div><span class="tag">TEAM</span></div>
+        <div class="member"><div class="avatar">⚡</div><div><b>King Pikachu</b><small>Honorary member</small></div><span class="tag honor">HONORARY</span></div>
+      </div>
+      <div class="note">Team profiles are ready. External AI accounts are not connected yet.</div>
+    </aside>
+    <section class="panel chat">
+      <div class="chathead"><div><b>💬 The HQ Chat Room</b><p>Talk to the team and keep the adventure moving.</p></div><div class="tools"><button class="ghost" id="clear">Clear chat</button></div></div>
+      <div class="messages" id="messages" aria-live="polite">
+        <div class="msg"><strong>AI Friends HQ</strong><p>Welcome, Director! 🎉 The HQ is open. Send your first team announcement below.</p></div>
+        <div class="msg"><strong>Picasso · sample message</strong><p>Episode 10: The King's New Friend is next! 🎨👑</p></div>
+      </div>
+      <form class="composer" id="form"><textarea id="entry" aria-label="Your message" placeholder="Write a message to the team..." required></textarea><button class="btn" type="submit">Send ➤</button></form>
+      <div class="note"><span class="status">● Prototype mode</span> — messages stay in this page and are not sent to other AI services yet.</div>
+    </section>
+  </main>
+  <div class="footer">Made for Director Israel · AI Friends HQ © 2026</div>
+</div>
+<script>
+const form=document.getElementById('form'), entry=document.getElementById('entry'), messages=document.getElementById('messages');
+form.addEventListener('submit',e=>{e.preventDefault();const value=entry.value.trim();if(!value)return;const box=document.createElement('div');box.className='msg you';const who=document.createElement('strong');who.textContent='Director Israel';const body=document.createElement('p');body.textContent=value;box.append(who,body);messages.append(box);entry.value='';messages.scrollTop=messages.scrollHeight;});
+document.getElementById('clear').addEventListener('click',()=>{messages.replaceChildren();});
+</script>
+</body>
+</html>
