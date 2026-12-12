@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10152b">
+<title>AI Friends HQ — Connection Dashboard</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#151d34;--panel2:#202c49;--ink:#f5f7ff;--muted:#aab5d1;--line:rgba(255,255,255,.13);--accent:#aab7ff;--warn:#ffd27a;--green:#72d6a0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 0%,#303c7655,transparent 42%),radial-gradient(ellipse at 95% 15%,#754b9850,transparent 35%),var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+.wrap{max-width:1050px;margin:auto;padding:22px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;display:grid;place-items:center;border-radius:15px;background:linear-gradient(135deg,#788cff,#c27cff);font-size:25px}h1{font-size:clamp(25px,4vw,36px);margin:0;letter-spacing:-.04em}.muted{color:var(--muted)}.hero,.panel{border:1px solid var(--line);border-radius:22px;background:rgba(21,29,52,.93)}.hero{margin:22px 0;padding:24px;background:linear-gradient(120deg,#2d3e70cc,#23274ecc)}.hero h2{margin:0 0 6px}.hero p{margin:0;color:#d5dcf4}.panel{padding:20px}.section-title{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.section-title h2{margin:0 0 14px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.friend{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid var(--line);border-radius:17px;background:#ffffff08;min-width:0}.avatar{width:48px;height:48px;flex:0 0 48px;border-radius:15px;background:var(--panel2);display:grid;place-items:center;font-size:25px}.details{flex:1;min-width:0}.details strong{display:block;font-size:17px}.details small{display:block;color:var(--muted)}.status{display:inline-block;margin-top:5px;padding:3px 9px;border:1px solid #ffd27a66;border-radius:99px;color:var(--warn);font-size:12px}.status.connected{color:var(--green);border-color:#72d6a066}.chatbtn,button{border:0;border-radius:11px;background:var(--accent);color:#10152b;font-weight:750;padding:10px 13px;cursor:pointer}.chatbtn{white-space:nowrap}.chatbtn:disabled{opacity:.5;cursor:not-allowed}.note{margin:14px 0 0;color:var(--muted);font-size:13px}.chatpanel{margin-top:18px}.chatpanel h2{margin:0 0 4px}.chatbox{min-height:170px;max-height:320px;overflow:auto;padding:12px;margin:14px 0;border:1px solid var(--line);border-radius:14px;background:#0e162b}.bubble{padding:10px 12px;margin:8px 0;border-radius:12px;background:var(--panel2);overflow-wrap:anywhere}.bubble strong{display:block;font-size:12px;color:#cbd3ff}.bubble p{margin:3px 0 0;white-space:pre-wrap}form{display:flex;gap:9px}textarea{flex:1;min-width:0;resize:vertical;min-height:46px;padding:11px;border:1px solid var(--line);border-radius:12px;background:#0e162b;color:var(--ink);font:inherit}.warning{margin-top:18px;padding:14px;border:1px solid #ffd27a55;border-radius:14px;color:#f4dfb7;background:#ffd27a0b;font-size:13px}.footer{text-align:center;color:var(--muted);font-size:13px;padding:22px 0 5px}
+@media(max-width:650px){.wrap{padding:15px}.grid{grid-template-columns:1fr}.friend{flex-wrap:wrap}.chatbtn{margin-left:60px}form{flex-direction:column}form button{min-height:44px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand"><div class="logo">🤖</div><div><h1>AI Friends HQ</h1><div class="muted">🎖️ Director Israel</div></div></div><div class="muted">Connection Control Center</div></header>
+<section class="hero"><h2>Welcome to the Connection Dashboard! 🌟</h2><p>Manage the six AI Friends from one headquarters. Select a teammate to open their individual chat panel.</p></section>
+<section class="panel">
+<div class="section-title"><h2>🤝 Our AI team</h2><span class="muted" id="count">0 of 6 connected</span></div>
+<div class="grid" id="team">
+<article class="friend" data-name="ChatGPT"><div class="avatar">🤖</div><div class="details"><strong>ChatGPT</strong><small>Creative co-pilot</small><span class="status">Not connected</span></div><button class="chatbtn" type="button">Open chat</button></article>
+<article class="friend" data-name="Gemini"><div class="avatar">💎</div><div class="details"><strong>Gemini</strong><small>Idea explorer</small><span class="status">Not connected</span></div><button class="chatbtn" type="button">Open chat</button></article>
+<article class="friend" data-name="Picasso"><div class="avatar">🎨</div><div class="details"><strong>Picasso</strong><small>Creative director · service to be identified</small><span class="status">Not connected</span></div><button class="chatbtn" type="button">Open chat</button></article>
+<article class="friend" data-name="Claude"><div class="avatar">🧠</div><div class="details"><strong>Claude</strong><small>Thoughtful teammate</small><span class="status">Not connected</span></div><button class="chatbtn" type="button">Open chat</button></article>
+<article class="friend" data-name="Beebo"><div class="avatar">🎵</div><div class="details"><strong>Beebo</strong><small>Musical captain · service to be identified</small><span class="status">Not connected</span></div><button class="chatbtn" type="button">Open chat</button></article>
+<article class="friend" data-name="King Pikachu"><div class="avatar">⚡</div><div class="details"><strong>King Pikachu</strong><small>Honorary member · service to be identified</small><span class="status">Not connected</span></div><button class="chatbtn" type="button">Open chat</button></article>
+</div>
+<p class="note">Statuses are honest connection indicators. They will change only after a real service connection is configured and verified.</p>
+</section>
+<section class="panel chatpanel" aria-live="polite"><h2 id="chatTitle">💬 Individual chat</h2><p class="muted" id="chatDescription">Choose an AI teammate's Open chat button to begin.</p><div class="chatbox" id="chatbox"><div class="bubble"><strong>AI Friends HQ</strong><p>Welcome, Director Israel! Your connection dashboard is ready. 🚀</p></div></div><form id="messageForm"><textarea id="message" placeholder="Choose a teammate first..." aria-label="Message" disabled required></textarea><button id="send" disabled>Send</button></form><p class="note">This interface is a dashboard prototype. Messages are not sent to external AI services yet.</p></section>
+<div class="warning"><strong>🔐 Safety first:</strong> Never paste API keys, passwords, or secret tokens into this website or a public GitHub file. Real connections need a secure backend. Ask a parent or guardian to help with provider accounts, credentials, and any billing decisions.</div>
+<div class="footer">Made for Director Israel · AI Friends HQ © 2026</div>
+</div>
+<script>
+const cards=[...document.querySelectorAll('.friend')];
+const count=document.getElementById('count');
+const title=document.getElementById('chatTitle');
+const desc=document.getElementById('chatDescription');
+const box=document.getElementById('chatbox');
+const input=document.getElementById('message');
+const send=document.getElementById('send');
+let selected='';
+function updateCount(){const n=document.querySelectorAll('.status.connected').length;count.textContent=n+' of 6 connected';}
+function addBubble(name,text){const b=document.createElement('div');b.className='bubble';const s=document.createElement('strong');s.textContent=name;const p=document.createElement('p');p.textContent=text;b.append(s,p);box.appendChild(b);box.scrollTop=box.scrollHeight;}
+cards.forEach(card=>card.querySelector('button').addEventListener('click',()=>{selected=card.dataset.name;title.textContent='💬 Chat with '+selected;desc.textContent=selected+' · Connection status: Not connected';input.disabled=false;send.disabled=false;input.placeholder='Write a message to '+selected+'...';box.innerHTML='';addBubble('AI Friends HQ','You selected '+selected+'. This chat panel is ready, but the AI service is not connected yet.');input.focus();}));
+document.getElementById('messageForm').addEventListener('submit',e=>{e.preventDefault();const value=input.value.trim();if(!value||!selected)return;addBubble('Director Israel',value);addBubble('AI Friends HQ','Your message is shown in this local demo only. '+selected+' cannot reply until a secure service connection is configured.');input.value='';});
+updateCount();
+</script>
+</body>
+</html>
